@@ -1,0 +1,9 @@
+torch
+transformers
+numpy
+scikit-learn
+openai
+urllib3
+instagrapi  # optional if you add auto-posting
+
+# This lets anyone run pip install -r requirements.txt to set up the project.

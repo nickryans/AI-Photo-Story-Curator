@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.json
+*.env
+.DS_Store
+
+# Do not commit your OpenAI API key or images if they are private.
